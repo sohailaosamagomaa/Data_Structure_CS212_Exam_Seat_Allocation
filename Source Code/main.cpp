@@ -17,7 +17,7 @@ struct Room
     int roomNumber;
     int seat_num;
     int availableSeats;
-    bool* seatOccupied;// true = full  false = empty
+    bool* seatOccupied;
     Room* next;
 };
 
@@ -25,14 +25,14 @@ const int MAX_STUDENT = 100;
 Student students [MAX_STUDENTS];
 int studentCount = 0;
 
-//stack functions
+
 bool isEmptyStack();
 int stackSize();
 void pushHistory();
 void popHistory();
 void displayHistory();
 
-//Queue functions
+
 bool isEmptyQueue();
 int sizeQueue();
 int frontQueue();
@@ -40,21 +40,21 @@ void enqueueStudent(int studentIndex);
 int dequeueStudent();
 void displayQueue(Student students[]);
 
-//linked list functions
+
 void insertStudent(int id, string name, int roomNumber, int seatNumber);
 void searchStudent(int id);
 bool deleteStudent (int id);
 Room* findAvailableRoom();
 void displayRoom();
 
-//BST functions
+
 void insertStudent(int id, string name, int roomNumber, int seatNumber);
 void searchStudent(int id);
 bool deleteStudent(int id);
 void displayBST();
 void displayPreOrderBST();
 
-//Sorting functions
+
 void displaySortedStudents(Student students[], int studentCount);
 
 int readInteger(string message){
@@ -138,7 +138,7 @@ void allocatedNextStudent()
         cout << "Queue is empty; no student was allocated.\n";
         return;
     }
-     //find the first seat that isn't occupied.
+    
      int availableSeatNumber= 0;
     
      for (int i = 0; i < roomPtr->seat_num; i++)
@@ -151,7 +151,7 @@ void allocatedNextStudent()
      }
      if (availableSeatNumber == 0)
      {
-        // Keep the queue unchanged if the room's seat data is inconsistent.
+        
         enqueueStudent(studentIndex);
         cout << "No free seat was found in the selected room.\n";
         return; 
