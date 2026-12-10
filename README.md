@@ -16,7 +16,7 @@
 * **Bubble Sort:** Ordering halls by free seats
 
   
-# Team members
+## Team members
 | Name | University ID | Responsibility |
 
 | [ Jana Mohamed Elsayed ] | [200066005] | Stack.cpp |
