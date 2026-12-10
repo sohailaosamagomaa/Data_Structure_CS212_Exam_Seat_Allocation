@@ -30,7 +30,7 @@ TreeNode* insertStudentNode(TreeNode* treePtr , int id , string name ,int roomNu
     if(id < treePtr->id ){
         treePtr->left = insertStudentNode(treePtr->left ,id, name ,roomNumber , seatNumber);
     }
-    else if ( id < treePtr->id ){
+    else if ( id > treePtr->id ){
          treePtr->right = insertStudentNode(treePtr->right ,id, name ,roomNumber , seatNumber);
     }
     
@@ -86,7 +86,7 @@ TreeNode* deleteStudentNode(TreeNode* treePtr, int id ,bool& found){
     if(id < treePtr->id ){
         treePtr->left = deleteStudentNode(treePtr-> left , id , found);
     }
-    else if( id , treePtr->id){
+    else if( id > treePtr->id){
         treePtr->right = deleteStudentNode(treePtr->right, id ,found);
     }
     else{
