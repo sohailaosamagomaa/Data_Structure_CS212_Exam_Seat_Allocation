@@ -1,20 +1,22 @@
 # Data_Structure_CS212_Exam_Seat_AllocationCS212 
 
-How to compile and run
-Open Visual Studio and create a new C++ Console App project.
-Delete the default .cpp file.
-Add main.cpp from the Source_Code folder as a Source File.
-Add all other files from Source_Code.
-Press Ctrl+F5 to run.
-(With g++: g++ main.cpp -o seatapp, then run)
+### Visual Studio
+1. Open Visual Studio and create a new **C++ Console App** project.
+2. Delete the default `.cpp` file.
+3. Add `main.cpp` from the `Source_Code` folder as a **Source File**.
+4. Add all other files from `Source_Code` to the project.
+5. Press `Ctrl + F5` to build and run.
+6. (With g++: g++ main.cpp -o seatapp, then run)
 
-Data structures (all implemented manually)
-Stack: recent seat changes (Undo)
-Queue: students waiting for a seat
-Linked List: exam hall records
-BST: student lookup by ID
-Bubble Sort: ordering halls by free seats
-Team members
+## Data Structures (Implemented Manually)
+* **Stack:** Recent seat changes (Undo)
+* **Queue:** Students waiting for a seat
+* **Linked List:** Exam hall records
+* **Binary Search Tree (BST):** Student lookup by ID
+* **Bubble Sort:** Ordering halls by free seats
+
+  
+#Team members
 | Name | University ID | Responsibility |
 
 | [ Jana Mohamed Elsayed ] | [200066005] | Stack.cpp |
