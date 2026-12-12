@@ -6,10 +6,10 @@
 3. Add `main.cpp` from the `Source_Code` folder as a **Source File**.
 4. Add all other files from `Source_Code` to the project.
 5. Press `Ctrl + F5` to build and run.
-6. (With g++: g++ main.cpp -o seatapp, then run)
+6. (g++ -std=c++17 -Wall -Wextra -pedantic main.cpp bst.cpp linkedlist.cpp queue.cpp sorting.cpp stack.cpp -o seat.exe, then run)
 
 ## Data Structures (Implemented Manually)
-* **Stack:** Recent seat changes (Undo)
+* **Stack:** Recent seat changes ()
 * **Queue:** Students waiting for a seat
 * **Linked List:** Exam hall records
 * **Binary Search Tree (BST):** Student lookup by ID
