@@ -22,7 +22,6 @@ struct Room {
 const int MAX_STUDENTS = 100;
 Student students[MAX_STUDENTS];
 int studentCount = 0;
-
 // Stack
 bool isEmptyStack();
 int StackSize();
@@ -30,7 +29,6 @@ void pushHistory(int studentID);
 void popHistory();
 void peekHistory();
 void displayHistory();
-
 // Queue
 bool isEmptyQueue();
 int sizeQueue();
@@ -243,5 +241,4 @@ int main() {
         }
     } while (choice != 0);
 
-    return 0;
-}
+    return 0; }
